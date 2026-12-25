@@ -1,21 +1,19 @@
-<div align="center">
-
 # Nimmerland Resources
 
-Artwork, textures, models and animations for Nimmerland SMP.
+The resource pack of Nimmerland SMP: artwork, textures, models and animations.
 
-**Creative assets** · Maintained by Esmae
+## Install
 
-[**Licensing**](LICENSING.md) · [**Client modpack**](https://github.com/eslithquinn-ux/Nimmerland-SMP-Modpack)
+If you play with the [Nimmerland modpack](https://github.com/eslithquinn-ux/Nimmerland-SMP-Modpack), check first whether the pack is already in your resource pack list.
 
-</div>
+1. Download the newest `.zip` from [Releases](https://github.com/eslithquinn-ux/NIMM-Resources/releases). Don't unpack it.
+2. In Minecraft, open Options → Resource Packs → Open Pack Folder and put the file there.
+3. Move the pack to the right side and press Done.
 
-## Using an asset
+## Using our art
 
-Check the asset’s origin before reusing it. Esmae’s original artwork, textures, models and animations are covered by [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party work, upstream assets and Pokémon intellectual property retain their own terms. See [Licensing and attribution](LICENSING.md) for the full scope.
+You may reuse Esmae's own artwork, textures, models and animations under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), as long as you give credit. Work by others and everything that belongs to Pokémon keeps its own rules, so check where a file comes from first. The full rules are in [Licensing and attribution](LICENSING.md).
 
-## Example credit
+Example credit, with your own details in the brackets:
 
-Replace the bracketed fields with the asset’s title and a description of your edits.
-
-> [Asset title] by Esmae (eslithquinn-ux), from [Nimmerland Resources](https://github.com/eslithquinn-ux/NIMM-Resources). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes made — [describe edits or state “none”].
+> [Asset title] by Esmae (eslithquinn-ux), from [Nimmerland Resources](https://github.com/eslithquinn-ux/NIMM-Resources). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes made: [describe edits or state "none"].
