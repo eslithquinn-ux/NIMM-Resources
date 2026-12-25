@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="Nimmerland Resources icon" width="128">
+</p>
+
 # Nimmerland Resources
 
 The resource pack of Nimmerland SMP: artwork, textures, models and animations.
